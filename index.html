@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biodata Akbar Maulana</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+header {
+    background: #111827;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #38bdf8;
+}
+
+header h1 {
+    color: #38bdf8;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* PROFIL */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: #1e293b;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    animation: muncul 1s ease;
+}
+
+.foto {
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: 30px;
+}
+
+.hero p {
+    color: #cbd5e1;
+}
+
+/* SECTION */
+section {
+    background: #1e293b;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    animation: muncul 1s ease;
+}
+
+section h2 {
+    color: #38bdf8;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #475569;
+    padding-bottom: 10px;
+}
+
+/* BIODATA */
+.biodata p {
+    padding: 10px 0;
+    border-bottom: 1px solid #334155;
+}
+
+strong {
+    color: #38bdf8;
+}
+
+/* PENDIDIKAN */
+.pendidikan {
+    border-left: 3px solid #38bdf8;
+    padding-left: 20px;
+}
+
+.pendidikan div {
+    margin-bottom: 25px;
+}
+
+.pendidikan h3 {
+    color: #38bdf8;
+}
+
+/* IMPIAN */
+.impian {
+    background: #172554;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: #94a3b8;
+    margin-top: 30px;
+    border-top: 2px solid #38bdf8;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HP */
+@media(max-width: 600px) {
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>BIODATA DIRI</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#biodata">Biodata</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#impian">Cita-Cita</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- PROFIL -->
+    <div class="hero" id="home">
+
+        <!-- Ganti foto.jpg dengan foto pribadi -->
+        <img src="foto.jpg"
+             alt="Foto Akbar Maulana"
+             class="foto">
+
+        <h2>AKBAR MAULANA</h2>
+
+        <p>Pelajar | Teknik Komputer dan Jaringan</p>
+
+        <p>
+            Terus Belajar, Berusaha,
+            dan Meraih Impian.
+        </p>
+
+    </div>
+
+    <!-- BIODATA -->
+    <section id="biodata">
+
+        <h2>Data Diri</h2>
+
+        <div class="biodata">
+
+            <p><strong>Nama Lengkap:</strong>
+            Akbar Maulana</p>
+
+            <p><strong>Tempat Lahir:</strong>
+            Sukabumi</p>
+
+            <p><strong>Tanggal Lahir:</strong>
+            12 Agustus 2008</p>
+
+            <p><strong>Jenis Kelamin:</strong>
+            Laki-laki</p>
+
+            <p><strong>Kelas:</strong>
+            XII TKJ</p>
+
+            <p><strong>Jurusan:</strong>
+            Teknik Komputer dan Jaringan</p>
+
+            <p><strong>Hobi:</strong>
+            Mempelajari teknologi</p>
+
+        </div>
+
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="pendidikan">
+
+        <h2>Perjalanan Pendidikan</h2>
+
+        <div class="pendidikan">
+
+            <div>
+                <h3>1. Sekolah Dasar (SD)</h3>
+
+                <p><strong>SDN BOJONGASIH</strong></p>
+
+                <p>
+                    Saya memulai perjalanan pendidikan
+                    di SDN Bojongasih. Di sekolah ini
+                    saya belajar membaca, menulis,
+                    berhitung, dan mendapatkan banyak
+                    pengalaman baru.
+                </p>
+            </div>
+
+            <div>
+                <h3>2. Madrasah Tsanawiyah (MTs)</h3>
+
+                <p><strong>MTS IKHWATUL IMAN 2</strong></p>
+
+                <p>
+                    Setelah lulus SD, saya melanjutkan
+                    pendidikan di MTs Ikhwatul Iman 2.
+                    Saya mendapatkan ilmu pengetahuan,
+                    pengalaman, serta teman-teman baru.
+                </p>
+            </div>
+
+            <div>
+                <h3>3. Sekolah Menengah Kejuruan (SMK)</h3>
+
+                <p><strong>SMK BINA ANAK BANGSA</strong></p>
+
+                <p>
+                    Saat ini saya bersekolah di
+                    SMK Bina Anak Bangsa kelas XII
+                    jurusan Teknik Komputer dan Jaringan.
+                    Saya mempelajari komputer, jaringan
+                    internet, perangkat jaringan,
+                    dan teknologi informasi.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section id="pengalaman">
+
+        <h2>Pengalaman Berkesan</h2>
+
+        <p>
+            Salah satu pengalaman yang paling berkesan
+            bagi saya adalah mengikuti kegiatan PKL
+            (Praktik Kerja Lapangan) dalam program sekolah.
+        </p>
+
+        <br>
+
+        <p>
+            Melalui kegiatan PKL, saya mendapatkan
+            kesempatan untuk mengenal dunia kerja
+            secara langsung, belajar hal-hal baru,
+            serta menerapkan ilmu yang telah dipelajari
+            selama berada di sekolah.
+        </p>
+
+        <br>
+
+        <p>
+            Pengalaman tersebut mengajarkan saya
+            tentang kedisiplinan, tanggung jawab,
+            kerja sama, dan pentingnya memiliki
+            keterampilan untuk menghadapi dunia kerja.
+        </p>
+
+    </section>
+
+    <!-- CITA-CITA -->
+    <section id="impian">
+
+        <h2>Cita-Cita dan Impian</h2>
+
+        <div class="impian">
+
+            <h3>Impian Pekerjaan</h3>
+
+            <p>
+                Cita-cita saya adalah bekerja di bidang
+                komputer dan teknologi. Saya ingin
+                mengembangkan kemampuan serta ilmu
+                yang telah saya pelajari di jurusan
+                Teknik Komputer dan Jaringan.
+            </p>
+
+        </div>
+
+        <div class="impian">
+
+            <h3>Impian Pendidikan</h3>
+
+            <p>
+                Selain ingin bekerja, saya juga memiliki
+                impian untuk melanjutkan pendidikan
+                ke perguruan tinggi negeri (PTN).
+            </p>
+
+            <p>
+                Saya ingin kuliah di universitas negeri
+                agar dapat menambah ilmu pengetahuan,
+                mengembangkan keterampilan, dan
+                mendapatkan masa depan yang lebih baik.
+            </p>
+
+            <p>
+                <strong>Universitas Impian:</strong>
+                Belum ditentukan.
+            </p>
+
+        </div>
+
+        <br>
+
+        <p>
+            Saya percaya bahwa setiap impian
+            membutuhkan usaha, doa, kerja keras,
+            dan semangat pantang menyerah.
+            Saya ingin membanggakan orang tua
+            dan meraih kesuksesan di masa depan.
+        </p>
+
+    </section>
+
+    <!-- PENUTUP -->
+    <section>
+
+        <h2>Penutup</h2>
+
+        <p>
+            Demikian biodata diri saya.
+            Saya berharap dapat terus belajar,
+            berkembang, dan menjadi pribadi yang
+            lebih baik. Semoga semua cita-cita
+            dan impian saya dapat tercapai.
+        </p>
+
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>&copy; 2026 Akbar Maulana</p>
+
+    <p>Website Biodata Diri</p>
+
+    <p>SMK BINA ANAK BANGSA - XII TKJ</p>
+
+</footer>
+
+</body>
+</html>
